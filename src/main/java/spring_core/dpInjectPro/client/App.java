@@ -15,21 +15,24 @@ public class App {
 		EmployeeDao edao = ioc.getBean("edao", EmployeeDao.class);
 		
 		
-		Employee emp1 = new Employee(3, "Nakul","Male", 96000);
+		Employee emp1 = new Employee(4, " sharma","Male", 96000);
 //		edao.saveEmployee(emp1);
+		System.out.println(emp1);
 		
 		
 //    	edao.updateEmployee(emp1);
 //    	System.out.println("updated successfully");
-//    	edao.deleteEmployee(7);
+    	edao.deleteEmployee(2);
+		System.out.println(emp1);
+
 //    	edao.deleteEmployee(9);
 
-		List<Employee> allEmp=edao.getAllEmp();
-//		
-		for (Employee employee : allEmp) {
-			System.out.println(employee);
-		}
-		System.out.println("Get successfully");
+//		List<Employee> allEmp=edao.getAllEmp();
+////		
+//		for (Employee employee : allEmp) {
+//			System.out.println(employee);
+//		}
+//		System.out.println("Get successfully");
 
 	}
 
